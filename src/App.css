@@ -1,0 +1,52 @@
+
+body {
+  background: #0f172a;
+  font-family: Segoe UI, sans-serif;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+.card, .table-card {
+  background: #020617;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.btn-row {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.connect { background: #22c55e; }
+.disconnect { background: #ef4444; }
+
+.status { margin-top: 10px; font-weight: bold; }
+
+table {
+  width: 100%;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #1e293b;
+}
